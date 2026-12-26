@@ -1,7 +1,7 @@
 {
   "_meta": {
     "targetLang": "pt",
-    "coverage": "180/180",
+    "coverage": "181/181",
     "generatedBy": "hand-authored by Claude (bootstrap commit) — NOT produced by scripts/translate.js",
     "note": "Traduções portuguesas escritas à mão para todas as strings traduzíveis de data/chronology.json (incluindo references[].publisherNote, que scripts/translate.js não conta no seu total de 79 strings). O inglês é a versão autoritativa; manter este cache em dia quando a prosa inglesa mudar. Sincronizada em 2026-08-05: 5 cadeias (2 papeis de figuras, 3 relacoes de organizacoes) foram reindexadas e ampliadas quando a prosa inglesa absorveu texto que antes vivia em campos nao traduziveis (figures[].dates, organizations[].founded). Sincronizada em 2026-08-06: 81 cadeias novas (os atos das causas: introducao, virtudes heroicas, decretos sobre milagres, a causa de Lucia dos Santos e as reformas institucionais de 1588, 1969 e 1983), 10 chaves reindexadas depois de a prosa inglesa ser reescrita, e pela primeira vez os dateNote, que agora sao traduzidos e exibidos (core#73). Sincronizado 2026-12-26: correções da revisão profunda (santos#24), 8 notas de referências novas e a grafia única «registr-».",
     "humanReviewed": false
@@ -186,6 +186,7 @@
     "The chapel's own history, which dates its solemn blessing to 6 August 1815 — official custodian record, devotional perspective (French).": "História da própria capela, que data a sua bênção solene em 6 de agosto de 1815 — registro oficial do guardião, perspectiva devocional (em francês).",
     "Primary document. Cited at no. 13, on what a nihil obstat for canonization does not declare.": "Documento primário. Citado no n. 13, sobre o que um nihil obstat para a canonização não declara.",
     "Mexican daily newspaper — independent report with a year-by-year summary of the dispute over Juan Diego's existence (Spanish).": "Diário mexicano — reportagem independente com um resumo ano a ano da disputa sobre a existência de Juan Diego (em espanhol).",
-    "Article in the Holy See's newspaper arguing for Juan Diego's historicity, reproduced by EWTN — a party to the dispute, not an independent source.": "Artigo do jornal da Santa Sé que argumenta a favor da historicidade de Juan Diego, reproduzido pela EWTN — uma das partes da disputa, não uma fonte independente."
+    "Article in the Holy See's newspaper arguing for Juan Diego's historicity, reproduced by EWTN — a party to the dispute, not an independent source.": "Artigo do jornal da Santa Sé que argumenta a favor da historicidade de Juan Diego, reproduzido pela EWTN — uma das partes da disputa, não uma fonte independente.",
+    "c. 1474 – 1548": "c. 1474 – 1548"
   }
 }
