@@ -23,15 +23,15 @@ rests on `wp-bernadette` alone.
 | Step | Date | `dateVerified` | Declaring document |
 |---|---|---|---|
 | Reported apparitions | 11 Feb – 16 July 1858 (eighteen) | **true** | `lourdes-apparitions` — the sanctuary's own account |
-| Apparitions declared worthy of belief | 1862, by **Bishop Bertrand-Sévère Laurence of Tarbes** | not a separate dataset event | `lourdes-apparitions` |
+| Apparitions judged authentic by the bishop | **18 Jan 1862**, by **Bishop Bertrand-Sévère Laurence of Tarbes** (commission set up 28 July 1858) | not a separate dataset event | `lourdes-recognition` |
 | Entered the Sisters of Charity of Nevers | 1866 | recorded in the death-event text | `wp-bernadette` |
 | Death | **16 April 1879**, convent of Saint-Gildard, Nevers, aged 35 | **true** *(was false)* | `aas-05-1913` p. 436 — the decree introducing her cause gives "die 16 aprilis anni 1879, aetatis suae trigesimoquinto" |
 | Introduction of the cause, signed by Pius X | **13 Aug 1913** | **true** | `aas-05-1913` p. 436. The Congregation resolved on 5 August that the Commission be signed "si Sanctissimo placuerit"; Pius X signed "die 13, eisdem mense et anno" |
 | Heroic virtues — **Venerable** | **18 Nov 1923** | **false** — see below | `aas-15-1923` pp. 592–596 |
-| Two miracles for the beatification | **1 May 1925** | **true** | `aas-17-1925` pp. 253–256. *De tuto* followed 2 June 1925 (p. 313) |
-| Beatification by Pius XI | **14 June 1925**, Rome (St Peter's) | **true** | `aas-17-1925` pp. 296–301 — the apostolic letter, "sub anulo Piscatoris, die xiv mensis iunii anno MDCCCCXXV"; `lourdes-beatification-centenary` reproduces the declaration |
-| Miracles for the canonization | **31 May 1933** | **true** | `aas-25-1933` p. 318. *De tuto* followed 2 July 1933 (p. 377) |
-| Canonization by Pius XI | **8 December 1933**, St Peter's Basilica, on the feast of the Immaculate Conception | **true** | `aas-25-1933` (consistory acts) and `lourdes-beatification-centenary` |
+| Two miracles for the beatification | **1 May 1925** | **true** | `aas-17-1925` pp. 254–257. *De tuto* followed 2 June 1925 (p. 313) |
+| Beatification by Pius XI | **14 June 1925**, Rome (St Peter's) | **true** | `aas-17-1925` pp. 296–300 — the apostolic letter, "sub anulo Piscatoris, die xiv mensis iunii anno MDCCCCXXV"; `lourdes-beatification-centenary` reproduces the declaration |
+| Miracles for the canonization | **31 May 1933** | **true** | `aas-25-1933` pp. 318–321. *De tuto* followed 2 July 1933 (pp. 377–379) |
+| Canonization by Pius XI | **8 December 1933**, St Peter's Basilica, on the feast of the Immaculate Conception | **true** | `aas-26-1934` pp. 5 and 73–82 (acts and decretal letter), `aas-25-1933` (consistory acts) and `lourdes-beatification-centenary` |
 
 The bootstrap's reading — that the sanctuary reproducing the 1925 declaration
 was a materially better citation than a custodian summarising one — held up
@@ -41,7 +41,7 @@ the two papal rites. See `../catherine-laboure/notes.md` §3 for the method and
 for why the bootstrap's "hard edge at Pius XII" was a claim about the wrong
 tree.
 
-### The 1923 decree dates itself two ways — the one flag left on her
+### The 1923 decree has four printed dates — the one flag left on her
 
 `aas-15-1923` prints the heroic-virtues decree with a subscription reading
 **`decimo nono calendas Decembres anno MDCCCCXXIII`** — a.d. XIX Kal. Dec.,
@@ -58,8 +58,12 @@ and independently calls itself the third day after Pentecost, which in 1925
 (Pentecost 31 May) is also 2 June. The method agrees with itself there, so the
 1923 disagreement is in the printed text, not in the reading of it.
 
-Secondary accounts give 18 November. The dataset carries **1923-11-18 with
-`dateVerified: false`** and a `dateNote` setting out all three readings. This is
+Two later papal letters give a date as well. The 1925 beatification letter
+(`aas-17-1925` p. 299) has `decimo nono kalendas apriles`, 14 March 1923, which
+is impossible because the general congregation met on 7 August. The decretal
+letter of canonization (`aas-26-1934` p. 77) has "die decima octava mensis
+Novembris", 18 November 1923. The dataset carries **1923-11-18 with
+`dateVerified: false`** and a `dateNote` setting out all four readings. This is
 the case the repo exists for: a primary source contradicting itself is recorded,
 not resolved.
 
@@ -70,7 +74,8 @@ not resolved.
   Bernadette Soubirous*. The load-bearing source for both papal dates.
   Official custodian record; reproduces the declaration.
 - **`lourdes-apparitions`** — the sanctuary's account of the eighteen 1858
-  apparitions, and of Bishop Laurence's 1862 judgment. Official but
+  apparitions. It does not mention Bishop Laurence's 1862 judgment; that is on
+  the sanctuary's recognition page (`lourdes-recognition`). Official but
   devotional; labeled as such.
 - **`wp-bernadette`** — Wikipedia, for biographical dates pending primary
   verification. No longer load-bearing for the death date.
@@ -101,7 +106,7 @@ unconsulted and is still the obvious source for the religious-life dates.
    entry on the strength of `wp-bernadette` alone.
 5. **The 1862 episcopal judgment.** Bishop Laurence's declaration is described
    inside the 1858 event text but has no event of its own and no citation
-   beyond the sanctuary's summary. If the *mandement* text can be found it
+   beyond the sanctuary's recognition page, which quotes it in English. If the *mandement* text can be found it
    deserves both.
 6. ~~AAS page-level citation for 8 December 1933~~ — **done**, along with the
    whole path.

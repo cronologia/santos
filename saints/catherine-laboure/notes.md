@@ -31,11 +31,11 @@ on `wp-laboure` alone.
 | Step | Date | `dateVerified` | Declaring document |
 |---|---|---|---|
 | Reported apparitions | night of 18–19 July 1830; again 27 Nov 1830 | **true** | `medaille-chapelle` — the Vincentian association's own account, dating both |
-| Miraculous Medal struck | 1832 | n/a (recorded inside the 1830 event text) | `medaille-chapelle` |
+| Miraculous Medal struck | 1832 | n/a (recorded inside the 1830 event text) | `medaille-histoire` |
 | Death | **31 Dec 1876**, hospice of Enghien, Paris | **true** *(was false)* | `aas-25-1933` p. 161 — the decree states she died "die 31 Decembris mensis anno 1876"; `aas-39-1947` p. 378 — the canonization formula fixes her feast on her *dies natalis*, 31 December |
 | Introduction of the cause, signed by Pius X | **12 Dec 1907**, Rome | **true** | `aas-25-1933` pp. 369–370 (the beatification letter recites it); `aas-39-1947` p. 37 dates the introduction to 1907 and names Pius X |
 | Heroic virtues — **Venerable** | **19 July 1931** | **true** | `aas-23-1931` pp. 381–384, decree of the Sacred Congregation of Rites, Card. Laurenti *Praefectus*, Carinci *Secretarius* |
-| Two miracles for the beatification | **13 Feb 1933** | **true** | `aas-25-1933` p. 161. *De tuto* followed 12 March 1933 (p. 217) |
+| Two miracles for the beatification | **13 Feb 1933** | **true** | `aas-25-1933` pp. 161–163. *De tuto* followed 12 March 1933 (pp. 217–219) |
 | Beatification by Pius XI | **28 May 1933**, Rome | **true** *(was false)* | `aas-25-1933` pp. 367–371 — the apostolic letter *Horti conclusi*, "sub anulo Piscatoris, die xxviii mensis Maii, anno MDCCCCXXXIII" |
 | Cause resumed for canonization | 1936 | not a dataset event | `aas-39-1947` p. 37 |
 | Two further miracles for the canonization | **26 May 1946** | **true** | `aas-38-1946` pp. 443–445. *De tuto* followed 8 Dec 1946 (`aas-39-1947` pp. 37–38) |
@@ -55,16 +55,14 @@ Both name their subjects, which is why the dataset can say so:
 - **13 February 1933** (beatification): "Constare de duobus miraculis, Venerabili
   Catharina Labouré intercedente, a Deo patratis" — followed by two named
   instantaneous and complete recoveries, one from acute diffuse purulent
-  peritonitis, one a boy's from Pott's disease of the cervical spine. The
-  scanned OCR renders the first subject's forename unreliably, which is why the
-  event text says *the decree names both subjects and their diagnoses* rather
-  than transcribing a name out of a 1933 scan.
+  peritonitis (Marius Zeme, legible), one a boy's from Pott's disease of the
+  cervical spine (Ioannes *Ribet* or *Bibet*, not settled by this scan). The
+  event text says *the decree names both subjects and their diagnoses*.
 - **26 May 1946** (canonization): two recoveries, of a woman from severe cardiac
   insufficiency with renal insufficiency (June 1933) and of a Daughter of
-  Charity from a severe adhesion syndrome (21 May 1937). Again both are named in
-  the decree; again the OCR of the surnames is inconsistent between the two
-  places the volume prints one of them, so the dataset describes rather than
-  transcribes.
+  Charity from a severe adhesion syndrome (she fell asleep on the night of 21 May
+  1937 and felt cured the next morning). Both are named: Sister Irène Pascal is
+  legible; the other surname reads *Goudret* or *Coudret*.
 
 In both cases the recorded event is the **recognition act**. Neither event text
 says a person was cured.
@@ -114,10 +112,9 @@ date, which the Holy See's own acts settle.
    baptism on the following day and the parents' names, Pierre Labouré and
    Madeleine Gontard (`aas-25-1933` p. 368). It is still not a dataset event and
    the birthplace is still not in `figures`.
-5. **The subjects of the four recognised cures.** The decrees name them; the
-   scan does not render the names reliably. A clean print or microfilm of *AAS*
-   25 p. 161 and *AAS* 38 pp. 443–444 would let the dataset name them the way
-   the Juan Diego 2001 decree is named.
+5. **The subjects of the four recognised cures.** The decrees name them.
+   Zeme and Pascal are legible; a clean print of *AAS* 25 pp. 162–163 and *AAS*
+   38 pp. 443–444 is needed for *Ribet/Bibet* and *Goudret/Coudret*.
 5. **The 1830 apparition dates** are marked verified on the strength of the
    *custodian's* account, not an independent one. That is a defensible
    standard for what a shrine says about its own chapel, but it is a weaker

@@ -20,9 +20,9 @@ shared citations.
 
 | Step | Date | `dateVerified` | Declaring document |
 |---|---|---|---|
-| Birth, Aljustrel | **5 March 1910** per the Shrine of Fátima (baptism 19 March); **11 March** in older devotional literature | recorded in `figures` **with the disagreement preserved** | `fatima-jacinta-birth` vs `wp-marto` |
+| Birth, Aljustrel | **5 March 1910** per the Shrine of Fátima (baptism 19 March); **11 March** on the baptismal certificate and in the Holy See's 2017 decree list | recorded in `figures` **with the disagreement preserved** | `fatima-jacinta-birth`, `fatima-chronology`, `ccs-decrees-2017` |
 | Reported apparitions | six, 13 May – 13 Oct 1917, Cova da Iria | **true** | `fatima-apparitions` |
-| Apparitions declared worthy of belief | 13 Oct 1930, by the bishop of Leiria | not a separate dataset event | `fatima-apparitions` |
+| Apparitions declared worthy of belief | 13 Oct 1930, by the bishop of Leiria | not a separate dataset event | `fatima-chronology` |
 | Death, Dona Estefânia hospital, Lisbon, aged 9 (purulent pleurisy following influenza, after surgery) | **20 February 1920** | **true** | `vaticanstate-jacinta` — Vatican City State's saint-of-the-day notice for her 20 February memorial |
 | Beatification by John Paul II | **13 May 2000**, Shrine of Fátima | **true** | `vat-marto-beatification-2000` |
 | Canonization by Pope Francis | **13 May 2017**, Shrine of Fátima | **true** | `vat-marto-canonization-2017` |
@@ -73,24 +73,22 @@ knowable.**
 
 ### The birth-date disagreement
 
-This is the one place in the dataset where two sources are in open conflict and
-the dataset **declines to resolve it** — and this pass has made the conflict
-sharper, not softer. The Shrine of Fátima — the custodian, publishing its own
-record — gives **5 March 1910**, with baptism on 19 March. Older devotional
-literature widely gives **11 March 1910**.
+Two official sources disagree, and the shrine explains why.
 
-**So does the Holy See.** The press bulletin of 23 March 2017 and the
-dicastery's register of decrees for that year both describe her as "nata l'11
-marzo 1910", and `ccs-marto` repeats it. The 11 March date is therefore not
-merely "older devotional literature": it is the date in the Church's own act of
-canonization. The shrine and the dicastery disagree, and the two are both
-official. The `figures` entry records the shrine's date *and names the
-disagreement inline*; a `disambiguation` item states it again, now naming the
-Holy See as the other party.
+- **11 March 1910** is on the baptismal certificate (register No. 19/1910 of the
+  parish of Fátima, cited in `fatima-chronology`), and the Holy See uses it: the
+  press bulletin of 23 March 2017 and the dicastery's register both have "nata
+  l'11 marzo 1910".
+- **5 March 1910** is the date the Shrine of Fátima keeps. It comes from Canon
+  Manuel Nunes Formigão's interrogation of 11 October 1917. The shrine's notice
+  (`fatima-jacinta-birth`) says 11 March was probably registered to avoid the
+  fine for a baptism more than eight days after birth. She was baptized on
+  19 March.
 
-The correct next step is the **Fátima parish baptismal register**, which has
-not been consulted. Note that a baptism date of 19 March is compatible with
-either birth date and does not by itself decide the question.
+An earlier version of this note said that the baptismal register "would settle"
+the question and had not been consulted. That was wrong: the shrine's own notice
+already reports what it says. The dataset gives the shrine's date and notes the
+disagreement.
 
 Neither date is a dataset *event*, so neither carries a `dateVerified` flag —
 which is why the disagreement is carried in prose instead. If a birth event is
@@ -107,24 +105,23 @@ ever added, it must be added flagged.
   of Saint Jacinta Marto's birth*. Official custodian record, devotional
   perspective. The source of the 5 March 1910 date.
 - **`fatima-apparitions`** — the shrine's narrative of the 1917 apparitions.
+- **`fatima-chronology`** — the shrine's *Chronology of the three seers*, with
+  the register number for her baptism.
 - **`wp-marto`** — Wikipedia; no longer the only source for the 11 March
   variant, which the Holy See's own decree register carries.
 - **`ccs-marto`**, **`ccs-decrees-2017`**, **`press-marto-2017`** — see
   `../francisco-marto/notes.md` §3.
 
-**Consulted and not used:** the Fátima parish register (still not accessed);
+**Consulted and not used:** the Fátima parish register itself (read only through
+the shrine's account of it);
 *AAS* vol. 91 (1999), searched for "Marto" with no result.
 
 ## 4. What remains unverified
 
-1. **Birth date: 5 or 11 March 1910.** See above. Open, deliberately left open,
-   and now a disagreement between two *official* sources rather than between a
-   custodian and devotional literature. The Fátima parish baptismal register
-   remains the thing that would settle it.
-2. **The "youngest non-martyr saint" claim** — it attaches most strongly to
-   Jacinta, who was the younger. Same weakness as flagged in
-   `../francisco-marto/notes.md` §4.1: universally reported, not stated by
-   either cited source.
+1. **Birth date: 5 or 11 March 1910.** The certificate says 11 March; the shrine
+   holds that 5 March is more likely. See above.
+2. ~~The "youngest non-martyr saint" claim~~ — **attributed**; see
+   `../francisco-marto/notes.md` §4.1.
 3. **The 1919 Lisbon hospital sequence.** She was moved from Aljustrel to
    Ourém and then to Lisbon; the dataset records only the death at Dona
    Estefânia. The intermediate stages are not sourced and not included.
