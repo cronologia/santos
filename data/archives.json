@@ -122,6 +122,18 @@
       "timestamp": "20260315172304",
       "checkedAt": "2026-08-10"
     },
+    "https://www.medaillemiraculeuse.org/fr/connaitre/la-chapelle/": {
+      "refId": "chapelle-histoire",
+      "archiveUrl": "https://web.archive.org/web/20261226143244/https://www.medaillemiraculeuse.org/fr/connaitre/la-chapelle/",
+      "timestamp": "20261226143244",
+      "checkedAt": "2026-12-26"
+    },
+    "https://www.medaillemiraculeuse.org/fr/connaitre/la-medaille-miraculeuse/": {
+      "refId": "medaille-histoire",
+      "archiveUrl": "https://web.archive.org/web/20261226143208/https://www.medaillemiraculeuse.org/fr/connaitre/la-medaille-miraculeuse/",
+      "timestamp": "20261226143208",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.vatican.va/archive/aas/documents/AAS-05-1913-ocr.pdf": {
       "refId": "aas-05-1913",
       "archiveUrl": "https://web.archive.org/web/20260412070101/https://www.vatican.va/archive/aas/documents/AAS-05-1913-ocr.pdf",
