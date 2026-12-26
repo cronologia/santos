@@ -1,7 +1,7 @@
 # Cronologia — Santos
 
 An open, source-referenced chronology of the **canonization paths of the seers
-of the major Marian apparitions** (1531–2017): Juan Diego Cuauhtlatoatzin
+of the major Marian apparitions** (1531–2023): Juan Diego Cuauhtlatoatzin
 (Guadalupe), Catherine Labouré (rue du Bac / the Miraculous Medal), Bernadette
 Soubirous (Lourdes), and Francisco and Jacinta Marto (Fátima).
 

@@ -64,13 +64,14 @@ here.
 
 ## Current state (2026-08-06, second pass)
 
-**Shipped.** 36 events (1588–2023), 6 figures, 3 organizations, 6
-disambiguation entries, 5 facts, 34 references. Three locales — `en`
-authoritative, `es` and `pt` complete at 169/169 translatable strings. Gate
+**Shipped.** 36 events (1531–2023), 6 figures, 3 organizations, 6
+disambiguation entries, 5 facts, 42 references (34 before the corrections of
+2026-12-26, santos#24). Three locales — `en`
+authoritative, `es` and `pt` complete at 180/180 translatable strings. Gate
 green: validator, build, 148 tests.
 
-**The reference base is now anchored on the gazette.** Nine volumes of *Acta
-Apostolicae Sedis* (1913, 1923, 1925, 1931, 1933, 1946, 1947, 1990, 2002) are
+**The reference base is now anchored on the gazette.** Ten volumes of *Acta
+Apostolicae Sedis* (1913, 1923, 1925, 1931, 1933, 1934, 1946, 1947, 1990, 2002) are
 cited **to the page**, and they carry the decrees themselves: the introductions
 of the Labouré and Soubirous causes signed by Pius X, the heroic-virtues
 decrees, four miracle decrees, both apostolic letters of beatification, and the
@@ -86,7 +87,7 @@ of sixteen:
 | Date | Event | Why flagged |
 |---|---|---|
 | 1531-12-09 | Guadalupe apparitions | traditional dates; the underlying documentary question is contested and this repo does not propose to close it |
-| 1923-11-18 | Soubirous declared Venerable | *AAS* vol. 15 dates the same decree three incompatible ways — see below |
+| 1923-11-18 | Soubirous declared Venerable | Holy See texts date the same decree four ways — see below |
 
 ### What the bootstrap got wrong, and it is worth knowing
 
@@ -119,11 +120,15 @@ subscription reading `decimo nono calendas Decembres` — **13 November**. The
 same decree says the pope chose "this present day, the twenty-sixth Sunday after
 Pentecost", which in 1923 was **Sunday 18 November**; 13 November was a Tuesday.
 The volume's chronological index files it under **"nov. 31"**, which is not a
-date. The Roman-date arithmetic was checked against a control in the same
+date. Two later papal letters add to it: the 1925 beatification letter
+(*AAS* 17, p. 299) says `decimo nono kalendas apriles`, **14 March 1923**, which
+cannot be right because the general congregation met on 7 August; the decretal
+letter of canonization (*AAS* 26, 1934, p. 77) says **18 November 1923** in
+words. The Roman-date arithmetic was checked against a control in the same
 volume family — the 1925 *de tuto* decree subscribes `quarto nonas iunias` and
 independently calls itself the third day after Pentecost, and both give 2 June —
 so the contradiction is in the printed text, not in the reading of it. The
-dataset carries 18 November flagged, with all three readings in the `dateNote`.
+dataset carries 18 November flagged, with all four readings in the `dateNote`.
 
 **`dateNote` renders now.** It did not at bootstrap: the field was written,
 never translated, and never displayed (core#73). The renderer, the
@@ -184,36 +189,37 @@ records the change and its two limits.
    for Labouré and Soubirous, four for the Martos and three for Lúcia. What is
    still absent by choice: the intermediate congregations
    (*antepraeparatoria* / *praeparatoria*), most *de tuto* decrees (recorded
-   inside the neighbouring event's text rather than as rows), and the subjects
-   of the cures that the decrees name only in a scan too poor to transcribe.
-4. **The "youngest non-martyr saints" claim** (the Martos) is stated in the
-   site's own voice in `facts` and again in the 2017 event text, but neither
-   cited source states it. It is universally reported and probably true; it is
-   still the weakest sentence in the dataset and should be attributed or
-   softened.
-5. **Jacinta Marto's birth date**, 5 vs 11 March 1910. Deliberately left open,
-   and now sharper: the Holy See's own 2017 decree register gives **11 March**,
-   so this is a disagreement between two official sources rather than between a
-   custodian and devotional literature. The Fátima parish baptismal register
-   would settle it.
+   inside the neighbouring event's text rather than as rows), and the names of
+   some of the cured (see item 9).
+4. ~~The "youngest non-martyr saints" claim~~ — **attributed.** Two cited sources
+   state it and they disagree: `wp-marto` names Jacinta, `fatima-francisco-birth`
+   names Francisco. The dataset now says who says which.
+5. ~~Jacinta Marto's birth date~~ — **answered as far as the sources go.** The
+   shrine's own notice (`fatima-jacinta-birth`) says the baptismal certificate
+   gives **11 March 1910**, the date the Holy See uses. The shrine keeps **5
+   March**, from Canon Formigão's interrogation of 11 October 1917, and thinks
+   the later date was probably registered to avoid a fine for late baptism. The
+   register was read here only through the shrine's account of it.
 6. **No `data/archives.json`.** No reference has a Wayback fallback yet. Run
    `scripts/archive-refs.js`; the shrine sites are the ones most likely to
    reorganize their URLs.
 7. **Scope.** Should this repo hold *only* apparition seers, or all recently
    canonized saints? The current title and subtitle commit to apparition
-   seers — the subtitle's date range widened to 1588–2023 in this pass, which
-   is a change of *depth*, not of roster. Broadening the roster is still a
+   seers — the subtitle's date range is 1531–2023, the span of the events. Broadening the roster is still a
    title change, not just more rows.
 8. **`AGENTS.md` is still the core template**, adapted only in its subject
    line. It describes `data/i18n/*.json` as machine-generated and not to be
    hand-edited; in this repo they are hand-authored and *are* the artifact to
    edit. Reconcile when the repo's own conventions have settled.
-9. **The two remaining unnamed cure subjects.** The 1933 and 1946 Labouré
-   decrees and the 1925 Soubirous decree all name their subjects; the scanned
-   OCR does not render the names reliably, so the dataset describes rather than
-   transcribes. A clean printing would let them be named the way the 2001 Juan
-   Diego decree's subject is.
-10. **A `refType` question the repo did not need to answer.** All 34 references
+9. **Names of the cured.** An earlier note said the scans were too poor to read
+   them. Most are legible and repeat within or across volumes: Marius Zeme
+   (*AAS* 25, pp. 161–163), Sister Irène Pascal (*AAS* 38, p. 444), Henri
+   Boisselet and Sister Marie-Mélanie Meyer (*AAS* 17, pp. 254–257; *AAS* 26,
+   p. 78), and Archbishop Alexis Lemaître (*AAS* 25, pp. 319–321; *AAS* 26,
+   p. 78). Two still need a cleaner scan: the boy *Ribet* or *Bibet* (1933) and
+   the woman *Goudret* or *Coudret* (1946). The event texts name only the two of
+   the 31 May 1933 decree so far.
+10. **A `refType` question the repo did not need to answer.** All 42 references
    fall inside the closed vocabulary, so the reporter ported in
    `cronologia/santos#5` prints no warning here.
 

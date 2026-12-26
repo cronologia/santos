@@ -93,7 +93,9 @@ knowable.**
   born 110 years ago*. Official custodian record, devotional perspective;
   labeled as such. Gives 11 June 1908 and 4 April 1919.
 - **`fatima-apparitions`** — the shrine's *Narrative of the Apparitions*, for
-  the 1917 series and the 1930 episcopal judgment.
+  the 1917 series. It does not carry the 1930 episcopal judgment.
+- **`fatima-chronology`** — the shrine's *Chronology of the three seers*: the
+  1930 pastoral letter, quoted, and the 1952 processes opened by the same bishop.
 - **`wp-marto`** — Wikipedia, cross-checking and the "youngest non-martyrs"
   claim.
 - **`ccs-marto`** — the Dicastery for the Causes of Saints' own page on the two.
@@ -112,15 +114,11 @@ for the beneficiary's name** (see §2).
 
 ## 4. What remains unverified
 
-1. **The "youngest non-martyr saints" claim.** The dataset states it in
-   `facts` and again in the 2017 event text, citing
-   `vat-marto-canonization-2017` and `wp-marto`. It is universally reported —
-   but it is a claim about the *whole* canonization record, and neither cited
-   source states it as such. It should either be attributed to whoever first
-   made it (Holy See press office statements around May 2017 are the likely
-   origin) or softened. **This is the weakest sentence in the dataset.**
-2. **The 1930 episcopal judgment.** The bishop of Leiria is not named and the
-   *providência* document is not cited beyond the shrine's summary. It has no
+1. ~~The "youngest non-martyr saints" claim~~ — **attributed.** `wp-marto` gives
+   the place to Jacinta, `fatima-francisco-birth` to Francisco. The dataset
+   reports both and takes neither as its own.
+2. **The 1930 episcopal judgment.** The pastoral letter of José Alves Correia da
+   Silva is cited only through the shrine's chronology (`fatima-chronology`). It has no
    event of its own.
 3. ~~The miracle attributed to their intercession~~ — **added**, as two
    recognition acts (1999 and 2017), worded as judgments and naming nobody.

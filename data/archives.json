@@ -1,7 +1,13 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "snapshots": {
+    "https://archivo.eluniversal.com.mx/nacion/77246.html": {
+      "refId": "eluniversal-jd-2002",
+      "archiveUrl": "https://web.archive.org/web/20260810080521/https://archivo.eluniversal.com.mx/nacion/77246.html",
+      "timestamp": "20260810080521",
+      "checkedAt": "2026-12-26"
+    },
     "https://en.wikipedia.org/wiki/Bernadette_Soubirous": {
       "refId": "wp-bernadette",
       "archiveUrl": "https://web.archive.org/web/20260716050430/https://en.wikipedia.org/wiki/Bernadette_Soubirous",
@@ -62,6 +68,12 @@
       "timestamp": "20260311105813",
       "checkedAt": "2026-08-10"
     },
+    "https://www.ewtn.com/catholicism/library/our-lady-of-guadalupe-historical-sources-5605": {
+      "refId": "lor-guadalupe-2002",
+      "archiveUrl": "https://web.archive.org/web/20261210050557/https://www.ewtn.com/catholicism/library/our-lady-of-guadalupe-historical-sources-5605",
+      "timestamp": "20261210050557",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.fatima.pt/en/news/saint-francisco-marto-was-born-110-years-ago": {
       "refId": "fatima-francisco-birth",
       "archiveUrl": "https://web.archive.org/web/20260116102914/https://www.fatima.pt/en/news/saint-francisco-marto-was-born-110-years-ago",
@@ -73,6 +85,12 @@
       "archiveUrl": "https://web.archive.org/web/20260212130537/https://www.fatima.pt/en/news/today-marks-the-anniversary-of-saint-jacinta-martos-birth",
       "timestamp": "20260212130537",
       "checkedAt": "2026-08-10"
+    },
+    "https://www.fatima.pt/en/pages/chronology-of-the-three-seers": {
+      "refId": "fatima-chronology",
+      "archiveUrl": "https://web.archive.org/web/20261211155904/https://www.fatima.pt/en/pages/chronology-of-the-three-seers",
+      "timestamp": "20261211155904",
+      "checkedAt": "2026-12-26"
     },
     "https://www.fatima.pt/en/pages/narrative-of-the-apparitions-": {
       "refId": "fatima-apparitions",
@@ -127,6 +145,12 @@
       "archiveUrl": "https://web.archive.org/web/20260528021011/https://www.vatican.va/archive/aas/documents/AAS-25-1933-ocr.pdf",
       "timestamp": "20260528021011",
       "checkedAt": "2026-08-10"
+    },
+    "https://www.vatican.va/archive/aas/documents/AAS-26-1934-ocr.pdf": {
+      "refId": "aas-26-1934",
+      "archiveUrl": "https://web.archive.org/web/20261206075437/https://www.vatican.va/archive/aas/documents/AAS-26-1934-ocr.pdf",
+      "timestamp": "20261206075437",
+      "checkedAt": "2026-12-26"
     },
     "https://www.vatican.va/archive/aas/documents/AAS-38-1946-ocr.pdf": {
       "refId": "aas-38-1946",
@@ -193,6 +217,12 @@
       "archiveUrl": "https://web.archive.org/web/20260221231342/https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020731_juan-diego_en.html",
       "timestamp": "20260221231342",
       "checkedAt": "2026-08-10"
+    },
+    "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_en.html": {
+      "refId": "ddf-norms-2024",
+      "archiveUrl": "https://web.archive.org/web/20261220041051/https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_en.html",
+      "timestamp": "20261220041051",
+      "checkedAt": "2026-12-26"
     },
     "https://www.vaticannews.va/en/vatican-city/news/2023-06/fatima-visionary-sr-lucia-declared-venerable.html": {
       "refId": "vaticannews-lucia-venerable",

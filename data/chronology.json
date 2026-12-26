@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "Saints — Chronology",
-    "subtitle": "Canonization paths of Marian-apparition seer saints (1588–2023)",
+    "subtitle": "Canonization paths of Marian-apparition seer saints (1531–2023)",
     "description": "An open, source-referenced chronology of the causes of the Catholic saints tied to the major Marian apparitions of Guadalupe, the Rue du Bac, Lourdes and Fátima — the dated acts from the introduction of a cause through the decrees on virtues and miracles to beatification and canonization, with the institutional reforms that shaped them.",
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/santos/",
-    "lastUpdated": "2026-08-05",
+    "lastUpdated": "2026-12-26",
     "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). Sanctity and miracles are recorded here as Church judgments: the dataset records who declared what and when, citing the declaring document, and does not assert supernatural claims as fact. A decree recognising a miracle is recorded as the recognition act, never as a statement that a person was cured, and where a decree names no beneficiary none is supplied from press accounts. A canonization is never recorded as authenticating an apparition. Contested claims are attributed to their authors; dates not yet verified against a primary source are flagged with a ? mark, and the note beneath such an event says why. Corrections against primary sources are welcome."
   },
   "facts": [
@@ -30,10 +30,11 @@
     },
     {
       "label": "Youngest non-martyr saints",
-      "value": "Francisco Marto (1908–1919) and Jacinta Marto (1910–1920), canonized by Pope Francis on 13 May 2017, are the youngest persons canonized by the Catholic Church who were not martyrs.",
+      "value": "The Shrine of Fátima calls Francisco Marto (1908–1919) the youngest saint of the Catholic Church who was not a martyr; Wikipedia gives that place to his sister Jacinta (1910–1920). Pope Francis canonized both on 13 May 2017.",
       "sources": [
         "vat-marto-canonization-2017",
-        "wp-marto"
+        "wp-marto",
+        "fatima-francisco-birth"
       ]
     },
     {
@@ -90,7 +91,8 @@
       "text": "Catherine Labouré, a novice of the Daughters of Charity, reported apparitions of the Virgin Mary in the mother-house chapel: on the night of 18–19 July 1830 and again on 27 November 1830, when she reported the vision from which the Miraculous Medal was struck in 1832.",
       "sources": [
         "medaille-chapelle",
-        "wp-laboure"
+        "wp-laboure",
+        "medaille-histoire"
       ]
     },
     {
@@ -99,9 +101,10 @@
       "dateVerified": true,
       "place": "Grotto of Massabielle, Lourdes, France",
       "title": "Lourdes apparitions reported by Bernadette Soubirous",
-      "text": "Bernadette Soubirous, aged fourteen, reported the first of eighteen apparitions of the Virgin Mary at the grotto of Massabielle; the series ran from 11 February to 16 July 1858. Bishop Laurence of Tarbes declared the apparitions worthy of belief in 1862.",
+      "text": "Bernadette Soubirous, aged fourteen, reported the first of eighteen apparitions of the Virgin Mary at the grotto of Massabielle; the series ran from 11 February to 16 July 1858. Bishop Laurence of Tarbes set up a commission of enquiry on 28 July 1858. In his decree of 18 January 1862 he judged that Mary 'really appeared to Bernadette Soubirous' and that the faithful 'have reason to believe it beyond doubt'.",
       "sources": [
         "lourdes-apparitions",
+        "lourdes-recognition",
         "wp-bernadette"
       ]
     },
@@ -109,7 +112,7 @@
       "year": 1876,
       "date": "1876-12-31",
       "dateVerified": true,
-      "dateNote": "Flag cleared against the Holy See's own acts. The Congregation of Rites' decree of 13 February 1933 states that she died in the Paris hospice 'die 31 Decembris mensis anno 1876' (AAS vol. 25, p. 161), the 1933 beatification letter places her death on the last day of December 1876 in her seventieth year, and the 1947 canonization formula fixes her feast on her dies natalis, 31 December (AAS vol. 39, p. 378). The bootstrap carried the date on secondary sources alone.",
+      "dateNote": "The date rests on the Holy See's own acts. The Congregation of Rites' decree of 13 February 1933 states that she died in the Paris hospice 'die 31 Decembris mensis anno 1876' (AAS vol. 25, p. 161), the 1933 beatification letter places her death on the last day of December 1876 in her seventieth year, and the 1947 canonization formula fixes her feast on her dies natalis, 31 December (AAS vol. 39, p. 378).",
       "place": "Hospice of Enghien, Paris, France",
       "title": "Death of Catherine Labouré",
       "text": "Catherine Labouré died at the hospice of Enghien in Paris, where she had served the elderly for over forty years. Her identity as the rue du Bac seer, kept quiet during her life, became generally known only around her death.",
@@ -124,7 +127,7 @@
       "year": 1879,
       "date": "1879-04-16",
       "dateVerified": true,
-      "dateNote": "Flag cleared against a primary document: the 1913 decree introducing her cause gives her death as 16 April 1879, in her thirty-fifth year (AAS vol. 5, p. 436). The bootstrap carried the date on secondary sources alone.",
+      "dateNote": "The date rests on a primary document: the 1913 decree introducing her cause gives her death as 16 April 1879, in her thirty-fifth year (AAS vol. 5, p. 436).",
       "place": "Convent of Saint-Gildard, Nevers, France",
       "title": "Death of Bernadette Soubirous",
       "text": "Bernadette died aged thirty-five at the convent of Saint-Gildard, mother house of the Sisters of Charity of Nevers, which she had entered in 1866.",
@@ -140,7 +143,7 @@
       "dateVerified": true,
       "place": "Rome, Italy",
       "title": "Pius X signs the introduction of Catherine Labouré's cause",
-      "text": "The ordinary processes having been completed in the Paris curia, Pius X signed the Commission of Introduction of the Cause by his own hand, opening the Roman phase before the Congregation of Rites. The 1933 beatification letter recites the year and the day (AAS vol. 25, pp. 369–370); the 1946 decree on the canonization miracles dates the introduction to 1907 and names Pius X (AAS vol. 39, p. 37).",
+      "text": "The ordinary processes having been completed in the Paris curia, Pius X signed the Commission of Introduction of the Cause by his own hand, opening the Roman phase before the Congregation of Rites. The 1933 beatification letter recites the year and the day (AAS vol. 25, pp. 369–370); the decree of 8 December 1946, that it was safe to proceed to the canonization, dates the introduction to 1907 and names Pius X (AAS vol. 39, p. 37).",
       "sources": [
         "aas-25-1933",
         "aas-39-1947"
@@ -166,7 +169,8 @@
       "text": "Lúcia dos Santos and her cousins Francisco and Jacinta Marto reported six monthly apparitions of the Virgin Mary between 13 May and 13 October 1917. The bishop of Leiria declared the apparitions worthy of belief on 13 October 1930.",
       "sources": [
         "fatima-apparitions",
-        "vat-marto-beatification-2000"
+        "vat-marto-beatification-2000",
+        "fatima-chronology"
       ]
     },
     {
@@ -197,12 +201,14 @@
       "year": 1923,
       "date": "1923-11-18",
       "dateVerified": false,
-      "dateNote": "The printed decree dates itself two ways. Its subscription reads decimo nono calendas Decembres anno MDCCCCXXIII — the nineteenth day before the Kalends of December, that is 13 November — while the decree's own narrative says the pope chose 'this present day, the twenty-sixth Sunday after Pentecost', which in 1923 fell on Sunday 18 November; 13 November was a Tuesday. The volume's chronological index compounds the problem by filing the decree under 'nov. 31', a date that does not exist. Secondary accounts give 18 November. The dataset carries 18 November flagged rather than choose between a Holy See text and itself.",
+      "dateNote": "Holy See texts give this decree four dates. The printed decree (AAS vol. 15, p. 596) is subscribed decimo nono calendas Decembres anno MDCCCCXXIII, that is 13 November, a Tuesday. Its own narrative says the pope chose 'this present day, the twenty-sixth Sunday after Pentecost', which in 1923 fell on 18 November. The volume's chronological index files it under 'nov. 31', a date that does not exist. The 1925 beatification letter says decimo nono kalendas apriles, that is 14 March 1923 (AAS vol. 17, p. 299), which cannot be right, because the general congregation met on 7 August. The decretal letter of canonization gives 18 November 1923 in words (AAS vol. 26, p. 77). The event is placed on 18 November, the date the decree's narrative and the canonization letter share, and stays flagged because the printed texts disagree.",
       "place": "Rome, Italy",
       "title": "Bernadette Soubirous declared Venerable",
       "text": "The Sacred Congregation of Rites decreed the heroic degree of the theological and cardinal virtues of the Servant of God Sister Marie-Bernard Soubirous, after the general congregation held before Pius XI on 7 August 1923 (AAS vol. 15, pp. 592–596).",
       "sources": [
-        "aas-15-1923"
+        "aas-15-1923",
+        "aas-17-1925",
+        "aas-26-1934"
       ]
     },
     {
@@ -211,7 +217,7 @@
       "dateVerified": true,
       "place": "Rome, Italy",
       "title": "Two cures declared miracles in Bernadette Soubirous' beatification cause",
-      "text": "On the feast of the Apostles Philip and James, Pius XI with the Congregation of Rites declared both proposed miracles established: an instantaneous and complete recovery from tuberculosis of the acute form with occlusion of the cavity, and a religious sister's recovery from a gastric ulcer, which the decree places at the Servant of God's tomb. The decree names both (AAS vol. 17, pp. 253–256). The decree that it was safe to proceed to beatification followed on 2 June 1925 (p. 313).",
+      "text": "On the feast of the Apostles Philip and James, Pius XI with the Congregation of Rites declared both proposed miracles established: an instantaneous and complete recovery from tuberculosis of the acute form with occlusion of the cavity, and a religious sister's recovery from a gastric ulcer, which the decree places at the Servant of God's tomb. The decree names both (AAS vol. 17, pp. 254–257). The decree that it was safe to proceed to beatification followed on 2 June 1925 (p. 313).",
       "sources": [
         "aas-17-1925"
       ]
@@ -222,7 +228,7 @@
       "dateVerified": true,
       "place": "Rome, Italy",
       "title": "Bernadette Soubirous beatified by Pius XI",
-      "text": "Pius XI beatified Bernadette Soubirous. The apostolic letter granting that the Venerable Marie-Bernard Soubirous be called Blessed is dated at St Peter's under the Fisherman's ring on 14 June 1925 (AAS vol. 17, pp. 296–301); the Sanctuary of Lourdes' centenary notice reproduces the declaration.",
+      "text": "Pius XI beatified Bernadette Soubirous. The apostolic letter granting that the Venerable Marie-Bernard Soubirous be called Blessed is dated at St Peter's under the Fisherman's ring on 14 June 1925 (AAS vol. 17, pp. 296–300); the Sanctuary of Lourdes' centenary notice reproduces the declaration.",
       "sources": [
         "aas-17-1925",
         "lourdes-beatification-centenary",
@@ -247,7 +253,7 @@
       "dateVerified": true,
       "place": "Rome, Italy",
       "title": "Two cures declared miracles in Catherine Labouré's beatification cause",
-      "text": "Pius XI, with the Congregation of Rites, declared that two miracles were established as worked by God through the intercession of the Venerable Catherine Labouré — a recovery from acute diffuse purulent peritonitis and a boy's recovery from Pott's disease of the cervical spine. The decree names both subjects and their diagnoses (AAS vol. 25, p. 161). What is dated here is the declaration; the dataset does not assert that the cures were miraculous, only that the Congregation judged them so. The decree that it was safe to proceed to beatification followed on 12 March 1933 (p. 217).",
+      "text": "Pius XI, with the Congregation of Rites, declared that two miracles were established as worked by God through the intercession of the Venerable Catherine Labouré — a recovery from acute diffuse purulent peritonitis and a boy's recovery from Pott's disease of the cervical spine. The decree names both subjects and their diagnoses (AAS vol. 25, pp. 161–163). What is dated here is the declaration; the dataset does not assert that the cures were miraculous, only that the Congregation judged them so. The decree that it was safe to proceed to beatification followed on 12 March 1933 (p. 217).",
       "sources": [
         "aas-25-1933"
       ]
@@ -256,7 +262,7 @@
       "year": 1933,
       "date": "1933-05-28",
       "dateVerified": true,
-      "dateNote": "Flag cleared. The apostolic letter Horti conclusi, by which Pius XI granted that the Venerable Catherine Labouré be thenceforth called Blessed, is dated at St Peter's under the Fisherman's ring on 28 May 1933 (AAS vol. 25, pp. 367–371). The bootstrap could cite the volume only at volume level.",
+      "dateNote": "The apostolic letter Horti conclusi, by which Pius XI granted that the Venerable Catherine Labouré be thenceforth called Blessed, is dated at St Peter's under the Fisherman's ring on 28 May 1933 (AAS vol. 25, pp. 367–371).",
       "place": "Rome, Italy",
       "title": "Catherine Labouré beatified by Pius XI",
       "text": "Pius XI beatified Catherine Labouré. The apostolic letter Horti conclusi, dated 28 May 1933, grants that she be called Blessed and that her office and Mass be celebrated in the dioceses of Dijon and Paris and in the houses of the Daughters of Charity and the Congregation of the Mission.",
@@ -271,7 +277,7 @@
       "dateVerified": true,
       "place": "Rome, Italy",
       "title": "Further cures declared miracles in Bernadette Soubirous' canonization cause",
-      "text": "The Congregation of Rites decreed the miracles required for the canonization of Blessed Marie-Bernard Soubirous (AAS vol. 25, p. 318); the decree that it was safe to proceed to the canonization followed on 2 July 1933 (p. 377). These are judgments on cures attributed to her intercession after her beatification, and are recorded here as such.",
+      "text": "The Congregation of Rites decreed the miracles required for the canonization of Blessed Marie-Bernard Soubirous (AAS vol. 25, pp. 318–321). The decree names both subjects: Alexis Lemaître, archbishop of Carthage, whose recovery from chronic amoebiasis it places at Nevers in August 1925, and a Good Shepherd sister, Maria a S. Fideli, whose recovery from tuberculosis of the spine and right knee it dates to Lourdes on 6 February 1928. The decree that it was safe to proceed to the canonization followed on 2 July 1933 (pp. 377–379). These are judgments on cures attributed to her intercession after her beatification, and are recorded here as such.",
       "sources": [
         "aas-25-1933"
       ]
@@ -282,9 +288,9 @@
       "dateVerified": true,
       "place": "Saint Peter's Basilica, Rome, Italy",
       "title": "Bernadette Soubirous canonized by Pius XI",
-      "text": "Pius XI canonized Bernadette Soubirous on the feast of the Immaculate Conception, 8 December 1933, the date announced in the consistory acts printed in Acta Apostolicae Sedis and confirmed by the Sanctuary of Lourdes' centenary notice.",
+      "text": "Pius XI canonized Bernadette Soubirous on the feast of the Immaculate Conception, 8 December 1933, the date printed at the head of the canonization acts and in the decretal letter (AAS vol. 26, pp. 5 and 73–82) and confirmed by the Sanctuary of Lourdes' centenary notice.",
       "sources": [
-        "aas-25-1933",
+        "aas-26-1934",
         "lourdes-beatification-centenary",
         "wp-bernadette"
       ]
@@ -295,7 +301,7 @@
       "dateVerified": true,
       "place": "Rome, Italy",
       "title": "Two further cures declared miracles in Catherine Labouré's canonization cause",
-      "text": "The canonization cause having been resumed in 1936, the Congregation of Rites declared two further miracles established through the intercession of Blessed Catherine Labouré: a recovery from severe cardiac insufficiency with renal insufficiency in June 1933, and a Daughter of Charity's recovery from a severe adhesion syndrome on 21 May 1937. The decree names both women (AAS vol. 38, pp. 443–445). Again the recognition act is the event. The decree that it was safe to proceed to canonization followed on 8 December 1946 (AAS vol. 39, pp. 37–38).",
+      "text": "The canonization cause having been resumed in 1936, the Congregation of Rites declared two further miracles established through the intercession of Blessed Catherine Labouré: a recovery from severe cardiac insufficiency with renal insufficiency in June 1933, and a Daughter of Charity's recovery from a severe adhesion syndrome in May 1937: the decree says she fell asleep on the night of 21 May and felt cured the next morning. It names both women (AAS vol. 38, pp. 443–445). Again the recognition act is the event. The decree that it was safe to proceed to canonization followed on 8 December 1946 (AAS vol. 39, pp. 37–38).",
       "sources": [
         "aas-38-1946",
         "aas-39-1947"
@@ -305,7 +311,7 @@
       "year": 1947,
       "date": "1947-07-27",
       "dateVerified": true,
-      "dateNote": "Flag cleared. Acta Apostolicae Sedis heads the acts 'in the solemn canonization of Blessed Catherine Labouré, virgin, on the twenty-seventh day of the month of July in the year 1947, held in the Vatican Basilica', and the volume's diary indexes the rite under 27 July (AAS vol. 39, pp. 377–378, 414). The bootstrap had only Pius XII's address of the following day, which confirms the canonization but does not date the rite.",
+      "dateNote": "Acta Apostolicae Sedis heads the acts 'in the solemn canonization of Blessed Catherine Labouré, virgin, on the twenty-seventh day of the month of July in the year 1947, held in the Vatican Basilica', and the volume's diary indexes the rite under 27 July (AAS vol. 39, pp. 377–378, 414). Pius XII's address of the following day confirms the canonization but does not date the rite.",
       "place": "Saint Peter's Basilica, Rome, Italy",
       "title": "Catherine Labouré canonized by Pius XII",
       "text": "Pius XII canonized Catherine Labouré in St Peter's Basilica, declaring her a saint and fixing her memory on 31 December, her dies natalis. The next day he received the canonization pilgrims in the Court of Saint Damasus and praised the newly canonized 'saint of silence'.",
@@ -321,9 +327,10 @@
       "dateVerified": true,
       "place": "Leiria, Portugal",
       "title": "Informative processes on Francisco and Jacinta Marto opened at Leiria",
-      "text": "José Alves Correia da Silva, bishop of Leiria, opened the informative process on the reputation of holiness and the virtues of Francisco Marto, and Jacinta's alongside it. The diocesan phase closed in 1979 — Jacinta's on 2 June, Francisco's on 1 August. It was the same diocese, and largely the same generation of officials, that had judged the 1917 apparitions worthy of belief in 1930; the two judgments remain distinct in kind.",
+      "text": "José Alves Correia da Silva, bishop of Leiria, opened the informative process on the reputation of holiness and the virtues of Francisco Marto, and Jacinta's alongside it. The diocesan phase closed in 1979 — Jacinta's on 2 June, Francisco's on 1 August. The same bishop had declared the 1917 apparitions worthy of belief in 1930; the two judgments remain distinct in kind.",
       "sources": [
-        "ccs-marto"
+        "ccs-marto",
+        "fatima-chronology"
       ]
     },
     {
@@ -332,9 +339,10 @@
       "dateVerified": true,
       "place": "Vatican City",
       "title": "The Congregation of Rites is divided; the Congregation for the Causes of Saints is created",
-      "text": "Paul VI's apostolic constitution Sacra Rituum Congregatio put two dicasteries in place of the Sacred Congregation of Rites, giving one the regulation of divine worship and the other the causes of saints. Earlier that year, on 19 March, his apostolic letter Sanctitas clarior had reduced the proof-gathering to a single cognitional process conducted by the bishop. Every act in this chronology before 1969 is an act of the Congregation of Rites; every act after it belongs to the new dicastery.",
+      "text": "Paul VI's apostolic constitution Sacra Rituum Congregatio put two dicasteries in place of the Sacred Congregation of Rites, giving one the regulation of divine worship and the other the causes of saints. Earlier that year, on 19 March, his apostolic letter Sanctitas clarior had reduced the proof-gathering to a single cognitional process conducted by the bishop. The Roman decrees on virtues and miracles in this chronology come from the Congregation of Rites before 1969 and from the new dicastery after it. The diocesan processes were opened by bishops, and the beatifications and canonizations are acts of popes.",
       "sources": [
-        "vat-dpm-1983"
+        "vat-dpm-1983",
+        "ccs-marto"
       ]
     },
     {
@@ -354,7 +362,7 @@
       "dateVerified": true,
       "place": "Vatican City",
       "title": "Francisco and Jacinta Marto declared Venerable",
-      "text": "John Paul II promulgated the decrees on the heroic virtues of the two Servants of God, on the anniversary of the first reported apparition. Whether children could exhibit heroic virtue at all was the contested question in the cause; the decrees answer it for these two, and answer nothing about what the children reported seeing.",
+      "text": "John Paul II promulgated the decrees on the heroic virtues of the two Servants of God, on the anniversary of the first reported apparition. The decrees judge how the two children lived; they do not rule on what the children reported seeing.",
       "sources": [
         "ccs-marto"
       ]
@@ -469,10 +477,11 @@
       "dateVerified": true,
       "place": "Shrine of Fátima, Portugal",
       "title": "Francisco and Jacinta Marto canonized by Pope Francis",
-      "text": "Pope Francis canonized Francisco and Jacinta Marto at Fátima on the centenary of the first apparition (homily of 13 May 2017, vatican.va). They are the youngest non-martyr saints in the Church's history.",
+      "text": "Pope Francis canonized Francisco and Jacinta Marto at Fátima on the centenary of the first apparition (homily of 13 May 2017, vatican.va). The Shrine of Fátima calls Francisco, and Wikipedia calls Jacinta, the Church's youngest saint who was not a martyr.",
       "sources": [
         "vat-marto-canonization-2017",
-        "wp-marto"
+        "wp-marto",
+        "fatima-francisco-birth"
       ]
     },
     {
@@ -524,7 +533,7 @@
     },
     {
       "name": "Francisco Marto",
-      "role": "The eldest of the two Marto seers of Fátima; died at ten in the influenza pandemic. Beatified 2000 by John Paul II, canonized 2017 by Pope Francis.",
+      "role": "The elder of the two Marto seers of Fátima; died at ten in the influenza pandemic. Beatified 2000 by John Paul II, canonized 2017 by Pope Francis.",
       "dates": "1908-06-11 – 1919-04-04",
       "country": "Portugal",
       "sources": [
@@ -534,13 +543,14 @@
     },
     {
       "name": "Jacinta Marto",
-      "role": "The youngest Fátima seer; died at nine in Lisbon. Beatified 2000 by John Paul II, canonized 2017 by Pope Francis — the youngest non-martyr saint. The birth date given is the Shrine of Fátima's; older devotional literature gives 11 March 1910 instead.",
+      "role": "The youngest Fátima seer; died at nine in Lisbon. Beatified 2000 by John Paul II, canonized 2017 by Pope Francis. The birth date given is the one the Shrine of Fátima keeps; the baptismal certificate and the Holy See's 2017 decree list give 11 March 1910.",
       "dates": "1910-03-05 – 1920-02-20",
       "country": "Portugal",
       "sources": [
         "fatima-jacinta-birth",
         "vaticanstate-jacinta",
-        "wp-marto"
+        "wp-marto",
+        "ccs-decrees-2017"
       ]
     },
     {
@@ -579,9 +589,10 @@
       "name": "Chapel of Our Lady of the Miraculous Medal (rue du Bac)",
       "founded": "1815",
       "place": "140 rue du Bac, Paris, France",
-      "relation": "The chapel of the Daughters of Charity mother house, opened in 1815. Site of the 1830 apparitions reported by Catherine Labouré and resting place of her remains; the association's site is used here as the custodian's own record — an official but devotional perspective.",
+      "relation": "The chapel of the Daughters of Charity mother house, blessed on 6 August 1815. Site of the 1830 apparitions reported by Catherine Labouré and resting place of her remains; the association's site is used here as the custodian's own record — an official but devotional perspective.",
       "sources": [
-        "medaille-chapelle"
+        "medaille-chapelle",
+        "chapelle-histoire"
       ]
     }
   ],
@@ -590,10 +601,11 @@
     "items": [
       {
         "title": "Canonizing the seer ≠ authenticating the apparition as fact",
-        "text": "A canonization is the Church's judgment on a person's holiness; approval of an apparition ('worthy of belief', declared by the local bishop) is a separate ecclesiastical judgment. Neither is recorded here as a statement that the reported events occurred; both are recorded as dated declarations by named authorities.",
+        "text": "A canonization is the Church's judgment on a person's holiness; approval of an apparition ('worthy of belief', declared by the local bishop) is a separate ecclesiastical judgment. The Dicastery for the Doctrine of the Faith states the distinction in its Norms of 17 May 2024 (no. 13): a nihil obstat granted for canonization processes 'does not imply a declaration of authenticity regarding any supernatural phenomena present in a person's life'. Neither is recorded here as a statement that the reported events occurred; both are recorded as dated declarations by named authorities.",
         "sources": [
-          "vat-marto-canonization-2017",
-          "lourdes-apparitions"
+          "ddf-norms-2024",
+          "lourdes-recognition",
+          "fatima-chronology"
         ]
       },
       {
@@ -605,28 +617,32 @@
       },
       {
         "title": "Juan Diego: canonized, and debated",
-        "text": "Some historians, notably the Vincentian scholar Stafford Poole, argue the documentary record for Juan Diego's existence is weak; the Holy See examined and rejected these objections before the 2002 canonization. Both the debate and the canonization are matters of record; this dataset asserts neither side of the historical question.",
+        "text": "Some historians, notably the Vincentian scholar Stafford Poole, argue the documentary record for Juan Diego's existence is weak. In January 2002 El Universal reported that the Vatican had set up a commission in 1998 to examine the historical basis for Juan Diego, that its conclusions were published in August 1999, and that clergy who doubted his existence wrote to the Vatican after that. The same month the English edition of L'Osservatore Romano, the Holy See's newspaper, carried an article defending his historicity. John Paul II canonized him on 31 July 2002. Both the debate and the canonization are matters of record; this dataset asserts neither side of the historical question.",
         "sources": [
           "wp-juan-diego",
+          "eluniversal-jd-2002",
+          "lor-guadalupe-2002",
           "vat-jd-canonization-2002"
         ]
       },
       {
         "title": "Jacinta Marto's birth date: 5 or 11 March 1910",
-        "text": "The Shrine of Fátima gives 5 March 1910 (with baptism on 19 March); older devotional literature often gives 11 March, and so does the Holy See — the decree list for the 2017 canonization miracle records her as 'nata l' 11 marzo 1910'. The dataset records the shrine's date and notes the disagreement rather than resolving it; the Fátima parish baptismal register would settle it.",
+        "text": "The Shrine of Fátima keeps 5 March 1910. Its own notice says that the baptismal certificate gives 11 March, and that 5 March comes from Canon Manuel Nunes Formigão's interrogation of the seers, dated 11 October 1917. The shrine thinks 11 March was probably registered to avoid a fine for baptizing a child more than eight days after birth; she was baptized on 19 March. The Holy See uses the registered date: the decree list for the 2017 canonization miracle records her as 'nata l'11 marzo 1910'. This dataset gives the shrine's date and notes the disagreement.",
         "sources": [
           "fatima-jacinta-birth",
+          "fatima-chronology",
           "ccs-decrees-2017",
           "wp-marto"
         ]
       },
       {
         "title": "A miracle decree records a judgment, not a cure",
-        "text": "The decrees in this chronology declare that a miracle is established as worked by God through a named intercession. That is a dated act of a Roman dicastery with a document behind it, and it is what the dataset records — never that a person was cured. Some decrees name the person and the diagnosis (Labouré 1933 and 1946, Soubirous 1925, Juan Diego 2001); others describe the case and name nobody (the Marto decrees of 1999 and 2017). Where the dicastery names nobody, no name is supplied here from press or shrine accounts, even where one is widely reported.",
+        "text": "The decrees in this chronology declare that a miracle is established as worked by God through a named intercession. That is a dated act of a Roman dicastery with a document behind it, and it is what the dataset records — never that a person was cured. Some decrees name the person and the diagnosis (Labouré 1933 and 1946, Soubirous 1925 and 1933, Juan Diego 2001); others describe the case and name nobody (the Marto decrees of 1999 and 2017). Where the dicastery names nobody, no name is supplied here from press or shrine accounts, even where one is widely reported.",
         "sources": [
           "aas-94-2002",
           "ccs-marto",
-          "press-marto-2017"
+          "press-marto-2017",
+          "aas-25-1933"
         ]
       },
       {
@@ -693,7 +709,7 @@
       "title": "Acta Apostolicae Sedis, vol. 25 (1933)",
       "url": "https://www.vatican.va/archive/aas/documents/AAS-25-1933-ocr.pdf",
       "publisher": "vatican.va (Acta Apostolicae Sedis)",
-      "publisherNote": "Official gazette of the Holy See for 1933. Cited at p. 161 for the decree on the two miracles in Catherine Labouré's beatification cause, at p. 217 for the decree that it was safe to proceed, at pp. 367–371 for the apostolic letter Horti conclusi beatifying her on 28 May 1933, and at pp. 318 and 377 for the corresponding acts in Bernadette Soubirous' canonization cause. The bootstrap cited this volume at volume level only; the acta have since been located inside it.",
+      "publisherNote": "Official gazette of the Holy See for 1933. Cited at pp. 161–163 for the decree on the two miracles in Catherine Labouré's beatification cause, at pp. 217–219 for the decree that it was safe to proceed, at pp. 367–371 for the apostolic letter Horti conclusi beatifying her on 28 May 1933, and at pp. 318–321 and 377–379 for the corresponding acts in Bernadette Soubirous' canonization cause.",
       "type": "official"
     },
     {
@@ -709,7 +725,7 @@
       "title": "Today marks the anniversary of Saint Jacinta Marto's birth",
       "url": "https://www.fatima.pt/en/news/today-marks-the-anniversary-of-saint-jacinta-martos-birth",
       "publisher": "Shrine of Fátima",
-      "publisherNote": "The shrine's own notice giving Jacinta's birth as 5 March 1910 — official custodian record, devotional perspective.",
+      "publisherNote": "The shrine's own notice giving Jacinta's birth as 5 March 1910, and saying that the baptismal certificate gives 11 March — official custodian record, devotional perspective.",
       "type": "official"
     },
     {
@@ -813,7 +829,7 @@
       "title": "Acta Apostolicae Sedis, vol. 17 (1925)",
       "url": "https://www.vatican.va/archive/aas/documents/AAS-17-1925-ocr.pdf",
       "publisher": "vatican.va (Acta Apostolicae Sedis)",
-      "publisherNote": "Cited at pp. 253–256 for the decree on the two miracles proposed for Bernadette Soubirous' beatification, at p. 313 for the decree that it was safe to proceed, and at pp. 296–301 for Pius XI's apostolic letter of beatification of 14 June 1925.",
+      "publisherNote": "Cited at pp. 254–257 for the decree on the two miracles proposed for Bernadette Soubirous' beatification, at p. 313 for the decree that it was safe to proceed, and at pp. 296–300 for Pius XI's apostolic letter of beatification of 14 June 1925.",
       "type": "official"
     },
     {
@@ -837,7 +853,7 @@
       "title": "Acta Apostolicae Sedis, vol. 39 (1947)",
       "url": "https://www.vatican.va/archive/aas/documents/AAS-39-1947-ocr.pdf",
       "publisher": "vatican.va (Acta Apostolicae Sedis)",
-      "publisherNote": "Cited at pp. 377–378 for the acts of Pius XII in the canonization of Catherine Labouré, which the volume dates to 27 July 1947, and at pp. 37–38 for the decree of 8 December 1946 that it was safe to proceed. This is the reference that closed the repository's longest-standing dating question.",
+      "publisherNote": "Cited at pp. 377–378 for the acts of Pius XII in the canonization of Catherine Labouré, which the volume dates to 27 July 1947, and at pp. 37–38 for the decree of 8 December 1946 that it was safe to proceed.",
       "type": "official"
     },
     {
@@ -911,6 +927,70 @@
       "publisher": "Carmelo de Santa Teresa, Coimbra",
       "publisherNote": "The postulation's own year-by-year record of Sister Lúcia's cause, published by the Carmel where she lived and died — official custodian record, devotional perspective. Source for the 2008 derogation from the five-year interval, the opening and closing of the diocesan inquiry, and the 2022 Positio.",
       "type": "official"
+    },
+    {
+      "id": "aas-26-1934",
+      "title": "Acta Apostolicae Sedis, vol. 26 (1934)",
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-26-1934-ocr.pdf",
+      "publisher": "vatican.va (Acta Apostolicae Sedis)",
+      "publisherNote": "Cited at p. 5 for the acts of Bernadette Soubirous' canonization on 8 December 1933 and at pp. 73–82 for Pius XI's decretal letter, which dates the decree on her virtues to 18 November 1923 (p. 77).",
+      "type": "official"
+    },
+    {
+      "id": "lourdes-recognition",
+      "title": "Official recognition of the apparitions",
+      "url": "https://www.lourdes-france.com/en/recognition-of-the-apparitions/",
+      "publisher": "Sanctuary of Our Lady of Lourdes",
+      "publisherNote": "The sanctuary's account of the 1858 commission of enquiry and of Bishop Laurence's decree of 18 January 1862, with an English text of his judgment — official custodian record, devotional perspective.",
+      "type": "official"
+    },
+    {
+      "id": "fatima-chronology",
+      "title": "Chronology of the three seers",
+      "url": "https://www.fatima.pt/en/pages/chronology-of-the-three-seers",
+      "publisher": "Shrine of Fátima",
+      "publisherNote": "The shrine's dated chronology of the three seers, with footnotes to parish registers. Cited for Jacinta's baptism, for the bishop of Leiria's pastoral letter of 13 October 1930 and for the processes he opened in 1952 — official custodian record, devotional perspective.",
+      "type": "official"
+    },
+    {
+      "id": "medaille-histoire",
+      "title": "La Médaille Miraculeuse : histoire et symboles",
+      "url": "https://www.medaillemiraculeuse.org/fr/connaitre/la-medaille-miraculeuse/",
+      "publisher": "Chapelle Notre-Dame de la Médaille Miraculeuse, Paris",
+      "publisherNote": "The chapel's own history of the medal, which says the first medals were struck and distributed in Paris in 1832 — official custodian record, devotional perspective (French).",
+      "type": "official"
+    },
+    {
+      "id": "chapelle-histoire",
+      "title": "La Chapelle de la rue du Bac : histoire et lieux majeurs",
+      "url": "https://www.medaillemiraculeuse.org/fr/connaitre/la-chapelle/",
+      "publisher": "Chapelle Notre-Dame de la Médaille Miraculeuse, Paris",
+      "publisherNote": "The chapel's own history, which dates its solemn blessing to 6 August 1815 — official custodian record, devotional perspective (French).",
+      "type": "official"
+    },
+    {
+      "id": "ddf-norms-2024",
+      "title": "Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena (17 May 2024)",
+      "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_en.html",
+      "publisher": "Dicastery for the Doctrine of the Faith (vatican.va)",
+      "publisherNote": "Primary document. Cited at no. 13, on what a nihil obstat for canonization does not declare.",
+      "type": "official"
+    },
+    {
+      "id": "eluniversal-jd-2002",
+      "title": "Reabren debate sobre Juan Diego",
+      "url": "https://archivo.eluniversal.com.mx/nacion/77246.html",
+      "publisher": "El Universal (Mexico), 22 January 2002",
+      "publisherNote": "Mexican daily newspaper — independent report with a year-by-year summary of the dispute over Juan Diego's existence (Spanish).",
+      "type": "news"
+    },
+    {
+      "id": "lor-guadalupe-2002",
+      "title": "Our Lady of Guadalupe: Historical Sources",
+      "url": "https://www.ewtn.com/catholicism/library/our-lady-of-guadalupe-historical-sources-5605",
+      "publisher": "L'Osservatore Romano, Weekly Edition in English, 23 January 2002, p. 8; EWTN",
+      "publisherNote": "Article in the Holy See's newspaper arguing for Juan Diego's historicity, reproduced by EWTN — a party to the dispute, not an independent source.",
+      "type": "news"
     }
   ]
 }

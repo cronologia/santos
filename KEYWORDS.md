@@ -69,8 +69,8 @@ papal acts actually live.
 - The apparition is usually indexed under the **Miraculous Medal** (*Médaille
   Miraculeuse*, *Medalla Milagrosa*, *Medalha Milagrosa*) or **rue du Bac**,
   not under her name.
-- **Pius XI and Pius XII are not on vatican.va** except for a thin speeches
-  tree. Her 1933 beatification and 1947 canonization live in the *Acta
+- **Pius XI and Pius XII are barely in vatican.va's speeches and homilies
+  trees.** Their acts are in its *Acta* archive (see cross-cutting trap 4). Her 1933 beatification and 1947 canonization live in the *Acta
   Apostolicae Sedis* — vols. **25 (1933)** and **39 (1947)** — as scanned,
   OCR'd Latin PDFs. Search the Latin form there, not the French one.
 
@@ -208,13 +208,13 @@ Two OCR traps in the scanned volumes, both encountered:
    | heroic virtues | virtudes heroicas | virtudes heroicas | virtutes heroicae |
    | worthy of belief (apparition) | digna de crédito | digna de crédito | — |
 
-4. **vatican.va coverage has a hard edge at roughly Pius XII.** John Paul II,
-   Benedict XVI and Francis are richly published in several languages; **Pius
-   XI is essentially absent** and Pius XII is thin and mostly French/Italian.
-   A zero on vatican.va for a 1925, 1933 or 1947 act is an artifact of the
-   corpus. The fallback is the *Acta Apostolicae Sedis* archive
-   (`vatican.va/archive/aas/`) — **scanned OCR'd PDFs, in Latin**, one volume
-   per year. OCR quality is uneven; expect Latin, expect errors, and expect to
+4. **vatican.va coverage depends on the tree.** The *homilies and speeches*
+   pages are rich for John Paul II, Benedict XVI and Francis, thin for Pius XII
+   and essentially empty for Pius XI. That edge belongs to those trees, not to
+   the site: the *Acta Apostolicae Sedis* archive on the same host
+   (`vatican.va/archive/aas/`) goes back to 1909, one **scanned, OCR'd PDF in
+   Latin** per year, and prints the 1913–1947 acts in full. So a zero for a 1925,
+   1933 or 1947 act means the wrong tree was searched. OCR quality is uneven;
    search inside the PDF rather than via the site index.
 5. **A canonization homily is not a decree.** The homily is preached *at* the
    rite and is what vatican.va publishes; the juridical act is elsewhere.
