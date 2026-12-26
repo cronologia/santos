@@ -59,6 +59,7 @@
   ],
   "events": [
     {
+      "id": "guadalupe-apparitions-reported-by-juan-diego",
       "year": 1531,
       "date": "1531-12-09",
       "dateVerified": false,
@@ -72,6 +73,7 @@
       ]
     },
     {
+      "id": "sixtus-v-establishes-the-sacred-congregation",
       "year": 1588,
       "date": "1588-01-22",
       "dateVerified": true,
@@ -83,6 +85,7 @@
       ]
     },
     {
+      "id": "rue-du-bac-apparitions-reported-by-catherine",
       "year": 1830,
       "date": "1830-07-18",
       "dateVerified": true,
@@ -96,6 +99,7 @@
       ]
     },
     {
+      "id": "lourdes-apparitions-reported-by-bernadette",
       "year": 1858,
       "date": "1858-02-11",
       "dateVerified": true,
@@ -109,6 +113,7 @@
       ]
     },
     {
+      "id": "death-of-catherine-laboure",
       "year": 1876,
       "date": "1876-12-31",
       "dateVerified": true,
@@ -124,6 +129,7 @@
       ]
     },
     {
+      "id": "death-of-bernadette-soubirous",
       "year": 1879,
       "date": "1879-04-16",
       "dateVerified": true,
@@ -138,6 +144,7 @@
       ]
     },
     {
+      "id": "pius-x-signs-the-introduction-of-catherine",
       "year": 1907,
       "date": "1907-12-12",
       "dateVerified": true,
@@ -150,6 +157,7 @@
       ]
     },
     {
+      "id": "pius-x-signs-the-introduction-of-bernadette",
       "year": 1913,
       "date": "1913-08-13",
       "dateVerified": true,
@@ -161,6 +169,7 @@
       ]
     },
     {
+      "id": "fatima-apparitions-reported",
       "year": 1917,
       "date": "1917-05-13",
       "dateVerified": true,
@@ -174,6 +183,7 @@
       ]
     },
     {
+      "id": "death-of-francisco-marto",
       "year": 1919,
       "date": "1919-04-04",
       "dateVerified": true,
@@ -186,6 +196,7 @@
       ]
     },
     {
+      "id": "death-of-jacinta-marto",
       "year": 1920,
       "date": "1920-02-20",
       "dateVerified": true,
@@ -198,6 +209,7 @@
       ]
     },
     {
+      "id": "bernadette-soubirous-declared-venerable",
       "year": 1923,
       "date": "1923-11-18",
       "dateVerified": false,
@@ -212,6 +224,7 @@
       ]
     },
     {
+      "id": "cures-declared-miracles-bernadette-beatification",
       "year": 1925,
       "date": "1925-05-01",
       "dateVerified": true,
@@ -223,6 +236,7 @@
       ]
     },
     {
+      "id": "bernadette-soubirous-beatified-by-pius-xi",
       "year": 1925,
       "date": "1925-06-14",
       "dateVerified": true,
@@ -236,6 +250,7 @@
       ]
     },
     {
+      "id": "catherine-laboure-declared-venerable",
       "year": 1931,
       "date": "1931-07-19",
       "dateVerified": true,
@@ -248,6 +263,7 @@
       ]
     },
     {
+      "id": "cures-declared-miracles-laboure-beatification",
       "year": 1933,
       "date": "1933-02-13",
       "dateVerified": true,
@@ -259,6 +275,7 @@
       ]
     },
     {
+      "id": "catherine-laboure-beatified-by-pius-xi",
       "year": 1933,
       "date": "1933-05-28",
       "dateVerified": true,
@@ -272,6 +289,7 @@
       ]
     },
     {
+      "id": "cures-declared-miracles-bernadette-canonization",
       "year": 1933,
       "date": "1933-05-31",
       "dateVerified": true,
@@ -283,6 +301,7 @@
       ]
     },
     {
+      "id": "bernadette-soubirous-canonized-by-pius-xi",
       "year": 1933,
       "date": "1933-12-08",
       "dateVerified": true,
@@ -296,6 +315,7 @@
       ]
     },
     {
+      "id": "cures-declared-miracles-laboure-canonization",
       "year": 1946,
       "date": "1946-05-26",
       "dateVerified": true,
@@ -308,6 +328,7 @@
       ]
     },
     {
+      "id": "catherine-laboure-canonized-by-pius-xii",
       "year": 1947,
       "date": "1947-07-27",
       "dateVerified": true,
@@ -322,6 +343,7 @@
       ]
     },
     {
+      "id": "informative-processes-on-francisco-and-jacinta",
       "year": 1952,
       "date": "1952-04-30",
       "dateVerified": true,
@@ -334,6 +356,7 @@
       ]
     },
     {
+      "id": "congregation-of-rites-is-divided",
       "year": 1969,
       "date": "1969-05-08",
       "dateVerified": true,
@@ -346,6 +369,7 @@
       ]
     },
     {
+      "id": "divinus-perfectionis-magister-recasts-the-law",
       "year": 1983,
       "date": "1983-01-25",
       "dateVerified": true,
@@ -357,6 +381,7 @@
       ]
     },
     {
+      "id": "francisco-and-jacinta-marto-declared-venerable",
       "year": 1989,
       "date": "1989-05-13",
       "dateVerified": true,
@@ -368,6 +393,7 @@
       ]
     },
     {
+      "id": "juan-diegos-holiness-of-life-and-immemorial-cult",
       "year": 1990,
       "date": "1990-04-09",
       "dateVerified": true,
@@ -380,6 +406,7 @@
       ]
     },
     {
+      "id": "juan-diego-beatified-by-john-paul-ii",
       "year": 1990,
       "date": "1990-05-06",
       "dateVerified": true,
@@ -391,6 +418,7 @@
       ]
     },
     {
+      "id": "cure-declared-a-miracle-martos-beatification",
       "year": 1999,
       "date": "1999-06-28",
       "dateVerified": true,
@@ -402,6 +430,7 @@
       ]
     },
     {
+      "id": "francisco-and-jacinta-marto-beatified-by-john",
       "year": 2000,
       "date": "2000-05-13",
       "dateVerified": true,
@@ -413,6 +442,7 @@
       ]
     },
     {
+      "id": "cure-declared-a-miracle-juan-diego-canonization",
       "year": 2001,
       "date": "2001-12-20",
       "dateVerified": true,
@@ -424,6 +454,7 @@
       ]
     },
     {
+      "id": "juan-diego-canonized-by-john-paul-ii",
       "year": 2002,
       "date": "2002-07-31",
       "dateVerified": true,
@@ -436,6 +467,7 @@
       ]
     },
     {
+      "id": "death-of-lucia-dos-santos",
       "year": 2005,
       "date": "2005-02-13",
       "dateVerified": true,
@@ -448,6 +480,7 @@
       ]
     },
     {
+      "id": "diocesan-inquiry-into-lucia-dos-santos-cause",
       "year": 2008,
       "date": "2008-04-30",
       "dateVerified": true,
@@ -459,6 +492,7 @@
       ]
     },
     {
+      "id": "cure-declared-a-miracle-martos-canonization",
       "year": 2017,
       "date": "2017-03-23",
       "dateVerified": true,
@@ -472,6 +506,7 @@
       ]
     },
     {
+      "id": "francisco-and-jacinta-marto-canonized-by-pope",
       "year": 2017,
       "date": "2017-05-13",
       "dateVerified": true,
@@ -485,6 +520,7 @@
       ]
     },
     {
+      "id": "lucia-dos-santos-declared-venerable",
       "year": 2023,
       "date": "2023-06-22",
       "dateVerified": true,
@@ -501,6 +537,7 @@
   ],
   "figures": [
     {
+      "id": "juan-diego-cuauhtlatoatzin",
       "name": "Juan Diego Cuauhtlatoatzin",
       "role": "Indigenous Mexican layman; seer of the 1531 Tepeyac apparitions according to the Guadalupan account received by the Church. Beatified 1990 and canonized 2002 by John Paul II. His historicity is debated by some historians — a debate recorded here, not resolved. The life dates given are the traditional ones carried by the Vatican's own canonization biography.",
       "dates": "c. 1474 – 1548",
@@ -511,6 +548,7 @@
       ]
     },
     {
+      "id": "catherine-laboure",
       "name": "Catherine Labouré",
       "role": "Daughter of Charity of Saint Vincent de Paul; seer of the 1830 rue du Bac apparitions from which the Miraculous Medal derives. Beatified 1933 by Pius XI, canonized 1947 by Pius XII.",
       "dates": "1806-05-02 – 1876-12-31",
@@ -522,6 +560,7 @@
       ]
     },
     {
+      "id": "bernadette-soubirous",
       "name": "Bernadette Soubirous",
       "role": "Seer of the 1858 Lourdes apparitions; Sister of Charity of Nevers (as Sister Marie-Bernard). Beatified 1925 and canonized 1933, both by Pius XI.",
       "dates": "1844-01-07 – 1879-04-16",
@@ -532,6 +571,7 @@
       ]
     },
     {
+      "id": "francisco-marto",
       "name": "Francisco Marto",
       "role": "The elder of the two Marto seers of Fátima; died at ten in the influenza pandemic. Beatified 2000 by John Paul II, canonized 2017 by Pope Francis.",
       "dates": "1908-06-11 – 1919-04-04",
@@ -542,6 +582,7 @@
       ]
     },
     {
+      "id": "jacinta-marto",
       "name": "Jacinta Marto",
       "role": "The youngest Fátima seer; died at nine in Lisbon. Beatified 2000 by John Paul II, canonized 2017 by Pope Francis. The birth date given is the one the Shrine of Fátima keeps; the baptismal certificate and the Holy See's 2017 decree list give 11 March 1910.",
       "dates": "1910-03-05 – 1920-02-20",
@@ -554,6 +595,7 @@
       ]
     },
     {
+      "id": "lucia-dos-santos",
       "name": "Lúcia dos Santos",
       "role": "The third and eldest Fátima seer; Carmelite nun (Sister Lúcia of Jesus and of the Immaculate Heart). NOT canonized: Pope Francis authorized the decree on her heroic virtues on 22 June 2023, making her Venerable; her cause continues.",
       "dates": "1907-03-28 – 2005-02-13",
@@ -655,6 +697,7 @@
       }
     ]
   },
+  "sourcing": {},
   "references": [
     {
       "id": "vat-jd-canonization-2002",
