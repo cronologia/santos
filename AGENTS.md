@@ -258,9 +258,24 @@ AND has no snapshot** is marked `priorityArchive` — top of the queue for
 
 ## Data quality & sourcing rules
 
-<Adapt the subject-specific rules here: the project's disambiguations, its
-contested terrain, its primary sources. Keep the five core rules from the
-sourcing-rules skill verbatim in spirit.>
+The five rules of the `sourcing-rules` skill apply. On top of them, for this subject
+(the background is in `context.md`):
+
+1. **Record judgments, never the things judged.** A canonization is "this pope, on
+   this date, in this document, declared this person a saint"; an approval is "this
+   bishop, on this date, declared these reported events worthy of belief".
+2. **A canonization does not authenticate an apparition,** and an approval does not
+   make a seer a saint. Never let one stand for the other.
+3. **Miracle decrees: never "N was cured".** Write that the dicastery declared a
+   miracle established through this person's intercession. Name the person cured
+   only if the decree does, even when the press gives a name.
+4. **The seers *reported* apparitions,** in every event, for every case.
+5. **This is not a chronology of apparitions.** Those belong to the sister sites
+   (`guadalupe`, `gracas`, `lourdes`, `fatima`): link to them. If a date differs
+   there, give both with sources and open a ticket.
+6. **Give each step its own name:** Servant of God, Venerable, Blessed, Saint. The
+   rules of 1588, 1969 and 1983 differ, so do not compare lengths of causes without
+   saying which rules applied.
 
 **If this project derives a searchable corpus** from PDFs, captions or scans,
 it ships a test beside the corpus asserting its SHAPE — nothing ending
